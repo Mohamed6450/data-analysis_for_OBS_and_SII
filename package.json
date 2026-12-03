@@ -1,0 +1,27 @@
+{
+  "name": "data-analysis-obs-sii",
+  "version": "1.0.0",
+  "description": "NHANES 2005–2018 Survival & Interaction Modeling",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mohamed6450/data-analysis_for_OBS_and_SII.git"
+  },
+  "keywords": [
+    "NHANES",
+    "analytics",
+    "survival-analysis"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Mohamed6450/data-analysis_for_OBS_and_SII/issues"
+  },
+  "homepage": "https://github.com/Mohamed6450/data-analysis_for_OBS_and_SII#readme",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
